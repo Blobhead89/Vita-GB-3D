@@ -22,3 +22,6 @@
 - Emulation Core: **Peanut-GB** (`deltabeard`)
 - Graphics & UI: **vitaGL** & **imgui-vita** (`Rinnegatamante`)
 
+
+## Licenses & Credits
+This project uses **vitaGL** (LGPL-3.0), **Peanut-GB** (MIT), and **imgui-vita**. See `COPYING.LESSER` and `COPYING` for full license terms.
