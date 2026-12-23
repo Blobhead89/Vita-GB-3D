@@ -1,0 +1,5 @@
+build/
+*.vpk
+*.elf
+*.bin
+*.self

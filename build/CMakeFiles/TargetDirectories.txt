@@ -1,0 +1,6 @@
+/home/blobhead/vita_gb/build/CMakeFiles/vita_gb.dir
+/home/blobhead/vita_gb/build/CMakeFiles/vita_gb-velf.dir
+/home/blobhead/vita_gb/build/CMakeFiles/vita_gb.self-self.dir
+/home/blobhead/vita_gb/build/CMakeFiles/vita_gb.vpk-vpk.dir
+/home/blobhead/vita_gb/build/CMakeFiles/edit_cache.dir
+/home/blobhead/vita_gb/build/CMakeFiles/rebuild_cache.dir

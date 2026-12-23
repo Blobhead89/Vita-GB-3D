@@ -1,0 +1,16 @@
+{
+  "configurations": [
+    {
+      "name": "PSVita",
+      "includePath": [
+        "${workspaceFolder}/**",
+        "/usr/local/vitasdk/arm-vita-eabi/include"
+      ],
+      "defines": ["__psp2__"],
+      "compilerPath": "/usr/local/vitasdk/bin/arm-vita-eabi-gcc",
+      "cStandard": "c11",
+      "intelliSenseMode": "gcc-arm"
+    }
+  ],
+  "version": 4
+}

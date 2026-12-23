@@ -1,0 +1,15 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build Vita VPK & Copy to Downloads",
+      "type": "shell",
+      "command": "mkdir -p build && cd build && cmake .. && make && cp *.vpk /mnt/c/Users/asabi/Downloads/",
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": ["$gcc"]
+    }
+  ]
+}

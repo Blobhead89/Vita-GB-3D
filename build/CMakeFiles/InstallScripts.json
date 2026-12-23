@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/blobhead/vita_gb/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
